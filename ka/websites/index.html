@@ -96,6 +96,7 @@ h1{margin:16px 0 14px;font-size:clamp(34px,5.4vw,60px);line-height:1.04;font-wei
 @media (max-width:860px){.flag{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.hero{padding:44px 0 26px}.kpis .n{font-size:20px}}
 @media (max-width:640px){.top .name{display:none}.top .wrap{justify-content:center}.sw a{padding:9px 8px;letter-spacing:.04em;font-size:10px}.lg button{padding:8px 7px}}
 @media (max-width:520px){.shots,.grid .shots{grid-template-columns:minmax(0,1fr) 78px;padding:14px}.body,.grid .body{padding:20px 18px}}
+.shots img.adm{grid-column:1/-1;aspect-ratio:1400/710;border-radius:10px}
 </style>
 <style id="premium">
 .hero h1 .w{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(10px);animation:win .9s cubic-bezier(.2,.75,.2,1) forwards;animation-delay:calc(var(--i)*55ms + 100ms)}
@@ -146,13 +147,13 @@ h1{margin:16px 0 14px;font-size:clamp(34px,5.4vw,60px);line-height:1.04;font-wei
 </section>
 
 <section class="sec">
-<div class="sh"><h2>Selected work</h2><span>02 — 07</span></div>
+<div class="sh"><h2>Selected work</h2><span>02 — 08</span></div>
 <div class="grid">
 
 <article class="card">
 <div class="shots"><img class="d" src="/work/monti-d.webp" alt="Montivarius — desktop" loading="lazy" decoding="async"><img class="m" src="/work/monti-product-m.webp" alt="Montivarius — mobile" loading="lazy" decoding="async"></div>
 <div class="body">
-<div class="ttl"><h3>Montivarius</h3><span class="meta">Own brand · Watches</span></div>
+<div class="ttl"><h3>Montivarius</h3><span class="meta">Watch brand</span></div>
 <p class="did">Everything built in-house — including AR try-on that fits the watch on your wrist and interactive 3D models right on the product page. Multiple payment methods integrated.</p>
 <div class="tags"><span class="tag">AR try-on</span><span class="tag">3D models</span><span class="tag">Payments</span><span class="tag">Build</span></div>
 <div class="acts"><a class="btn" href="https://montivarius.com" target="_blank" rel="noopener noreferrer">Visit ↗</a></div>
@@ -200,6 +201,27 @@ h1{margin:16px 0 14px;font-size:clamp(34px,5.4vw,60px);line-height:1.04;font-wei
 </div>
 </article>
 
+<article class="card">
+<div class="shots"><img class="d" src="/work/asmart-d.webp" alt="a-smart.ge — desktop" loading="lazy" decoding="async"><img class="m" src="/work/asmart-m.webp" alt="a-smart.ge — mobile" loading="lazy" decoding="async"></div>
+<div class="body">
+<div class="ttl"><h3>a-smart.ge</h3><span class="meta">Online store · GE</span></div>
+<p class="did">Apple-focused online store with 0% installments, trade-in and fast delivery — designed and built end-to-end.</p>
+<div class="tags"><span class="tag">Design</span><span class="tag">Build</span><span class="tag">Installments</span><span class="tag">Trade-in</span></div>
+<div class="acts"><a class="btn" href="https://a-smart.ge" target="_blank" rel="noopener noreferrer">Visit ↗</a></div>
+</div>
+</article>
+
+<article class="card">
+<div class="shots"><img class="d" src="/work/gt-d.webp" alt="General Trading — desktop" loading="lazy" decoding="async"><img class="m" src="/work/gt-m.webp" alt="General Trading — mobile" loading="lazy" decoding="async"><img class="adm" src="/work/gt-admin.webp" alt="General Trading — custom admin panel" loading="lazy" decoding="async"></div>
+<div class="body">
+<div class="ttl"><h3>General Trading</h3><span class="meta">Corporate catalog · GE</span></div>
+<p class="did">Medical and lab equipment catalog in three languages, with a custom admin panel built from scratch: the team manages products, brands, categories and quote requests themselves.</p>
+<div class="tags"><span class="tag">Build</span><span class="tag">Custom admin panel</span><span class="tag">Multi-language</span><span class="tag">Quote requests</span></div>
+<div class="acts"><a class="btn" href="https://generaltrading.ge" target="_blank" rel="noopener noreferrer">Visit ↗</a></div>
+</div>
+</article>
+
+
 
 </div>
 </section>
@@ -210,6 +232,12 @@ h1{margin:16px 0 14px;font-size:clamp(34px,5.4vw,60px);line-height:1.04;font-wei
 </footer>
 </main>
 <script>I18N.init({
+ "Watch brand":"საათების ბრენდი","Online store · GE":"ონლაინ მაღაზია · GE","Corporate catalog · GE":"კორპორატიული კატალოგი · GE",
+"Apple-focused online store with 0% installments, trade-in and fast delivery — designed and built end-to-end.":"Apple-ის ტექნიკის ონლაინ მაღაზია 0%-იანი განვადებით, Trade-in-ით და სწრაფი მიწოდებით — სრული დიზაინი და აწყობა.",
+"Installments":"განვადება","Trade-in":"Trade-in",
+"Medical and lab equipment catalog in three languages, with a custom admin panel built from scratch: the team manages products, brands, categories and quote requests themselves.":"სამედიცინო და ლაბორატორიული აღჭურვილობის კატალოგი სამ ენაზე, ნულიდან აწყობილი ადმინ-პანელით: გუნდი პროდუქტებს, ბრენდებს, კატეგორიებსა და ფასის მოთხოვნებს თავად მართავს.",
+"Custom admin panel":"საკუთარი ადმინ-პანელი","Quote requests":"ფასის მოთხოვნები",
+
 __title:"საიტები — გიორგი კვარაცხელია","Websites":"საიტები","For you":"შენთვის",
 "Websites I build":"საიტები, რომლებსაც ვაწყობ",
 "Marketer-built stores and sites that sell, rank and track.":"მარკეტოლოგის აწყობილი საიტები და მაღაზიები — ყიდის, Google-ში მაღლაა და ყველაფერს ზომავს.",
