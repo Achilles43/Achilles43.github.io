@@ -102,7 +102,8 @@ h1{margin:16px 0 14px;font-size:clamp(34px,5.4vw,60px);line-height:1.04;font-wei
 .vcard:hover{border-color:var(--line2)}
 .vbox{position:relative;aspect-ratio:9/16;background:#05080C;cursor:pointer}
 .vbox video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.snd{position:absolute;right:12px;bottom:12px;font:600 10.5px/1 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase;padding:8px 10px;border-radius:8px;border:1px solid var(--line2);background:rgba(10,14,20,.78);color:var(--text);pointer-events:none}
+.snd{position:absolute;right:12px;bottom:12px;font:600 10.5px/1 'JetBrains Mono','Noto Sans Georgian',monospace;letter-spacing:.06em;text-transform:uppercase;padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.28);background:rgba(10,14,20,.72);color:#fff!important;pointer-events:none;backdrop-filter:blur(4px)}
+.vgrid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
 .vbody{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px}
 .vbody h3{margin:0;font-size:16px;font-weight:700;letter-spacing:-.01em;line-height:1.3}
 .igrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px;align-items:start}
@@ -113,7 +114,7 @@ h1{margin:16px 0 14px;font-size:clamp(34px,5.4vw,60px);line-height:1.04;font-wei
 .step .n{font:600 11px/1 'JetBrains Mono',monospace;color:var(--acc);letter-spacing:.12em}
 .step h3{margin:10px 0 6px;font-size:16px}
 .step p{margin:0;color:var(--muted);font-size:14px;line-height:1.55}
-@media (max-width:860px){.igrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.vgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.vgrid.four{grid-template-columns:repeat(2,minmax(0,1fr))}.vgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:520px){.igrid{grid-template-columns:1fr}.vbody{padding:12px 12px 14px}.vbody h3{font-size:14px}.steps{grid-template-columns:1fr}}
 </style>
 <style id="premium">
@@ -152,13 +153,23 @@ h1{margin:16px 0 14px;font-size:clamp(34px,5.4vw,60px);line-height:1.04;font-wei
 
 <section class="sec">
 <div class="sh"><h2>Brand videos</h2><span>mywatch.ge · casio.ge</span></div>
-<div class="igrid">
-<div class="ig"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Df1j3qoidqW/" data-instgrm-version="14" style="background:#111722;border:0;margin:0;min-width:0;width:100%"><a href="https://www.instagram.com/p/Df1j3qoidqW/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></blockquote></div>
-<div class="ig"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DgaQLwmP2xR/" data-instgrm-version="14" style="background:#111722;border:0;margin:0;min-width:0;width:100%"><a href="https://www.instagram.com/p/DgaQLwmP2xR/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></blockquote></div>
-<div class="ig"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DgkjYKLTwgq/" data-instgrm-version="14" style="background:#111722;border:0;margin:0;min-width:0;width:100%"><a href="https://www.instagram.com/p/DgkjYKLTwgq/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></blockquote></div>
-<div class="ig"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DfrQq8gvAlw/" data-instgrm-version="14" style="background:#111722;border:0;margin:0;min-width:0;width:100%"><a href="https://www.instagram.com/p/DfrQq8gvAlw/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></blockquote></div>
-<div class="ig"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DgM4TsnJmcw/" data-instgrm-version="14" style="background:#111722;border:0;margin:0;min-width:0;width:100%"><a href="https://www.instagram.com/p/DgM4TsnJmcw/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></blockquote></div>
-<div class="ig"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DgQD4lBODCJ/" data-instgrm-version="14" style="background:#111722;border:0;margin:0;min-width:0;width:100%"><a href="https://www.instagram.com/p/DgQD4lBODCJ/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></blockquote></div>
+<div class="vgrid four">
+<article class="vcard">
+<div class="vbox"><video src="/work/videos/mw18.mp4" poster="/work/vid-mw18.webp" muted loop playsinline preload="none"></video><span class="snd">🔇 Tap for sound</span></div>
+<div class="vbody"><h3>Quartz vs mechanical</h3><div class="tags"><span class="tag">mywatch.ge</span></div></div>
+</article>
+<article class="vcard">
+<div class="vbox"><video src="/work/videos/cg31.mp4" poster="/work/vid-cg31.webp" muted loop playsinline preload="none"></video><span class="snd">🔇 Tap for sound</span></div>
+<div class="vbody"><h3>Casio F-91W — unchanged since 1989</h3><div class="tags"><span class="tag">casio.ge</span></div></div>
+</article>
+<article class="vcard">
+<div class="vbox"><video src="/work/videos/mw48.mp4" poster="/work/vid-mw48.webp" muted loop playsinline preload="none"></video><span class="snd">🔇 Tap for sound</span></div>
+<div class="vbody"><h3>Why watches have jewels</h3><div class="tags"><span class="tag">mywatch.ge</span></div></div>
+</article>
+<article class="vcard">
+<div class="vbox"><video src="/work/videos/cg46.mp4" poster="/work/vid-cg46.webp" muted loop playsinline preload="none"></video><span class="snd">🔇 Tap for sound</span></div>
+<div class="vbody"><h3>The watch that runs on light</h3><div class="tags"><span class="tag">casio.ge</span></div></div>
+</article>
 </div>
 </section>
 
@@ -187,7 +198,7 @@ h1{margin:16px 0 14px;font-size:clamp(34px,5.4vw,60px);line-height:1.04;font-wei
 </article>
 <article class="vcard">
 <div class="vbox"><video src="https://thumbrake.ge/v/07-piramida.mp4" poster="/work/vid-07-piramida.webp" muted loop playsinline preload="none"></video><span class="snd">🔇 Tap for sound</span></div>
-<div class="vbody"><h3>The Great Pyramid</h3><div class="tags"><span class="tag">Brand hook</span></div></div>
+<div class="vbody"><h3>The Great Pyramid</h3><div class="tags"><span class="tag">Online store</span></div></div>
 </article>
 </div>
 </section>
@@ -207,7 +218,7 @@ h1{margin:16px 0 14px;font-size:clamp(34px,5.4vw,60px);line-height:1.04;font-wei
 <div class="acts" style="margin:0"><a class="btn p" href="mailto:kvaratskhelia.giorgi777@gmail.com">Email me</a><a class="btn" href="/websites/">See websites →</a></div>
 </footer>
 </main>
-<script>I18N.init({"__title": "ვიდეო რეკლამა — გიორგი კვარაცხელია", "Websites": "საიტები", "Videos": "ვიდეო", "For you": "შენთვის", "Video ads we make": "ვიდეო რეკლამა, რომელსაც ვქმნით", "Animated video ads that stop the scroll.": "ანიმაციური ვიდეო რეკლამა, რომელიც სქროლს აჩერებს.", "Short motion videos for Reels, TikTok and Stories: a hook in the first second, a clear message and a call to action. Script, design, animation and voice-over are all done in-house.": "მოკლე ანიმაციური ვიდეოები Reels-ის, TikTok-ისა და Stories-ისთვის: ჰუკი პირველსავე წამში, მკაფიო გზავნილი და მოწოდება მოქმედებისკენ. სცენარს, დიზაინს, ანიმაციასა და გახმოვანებას თავად ვაკეთებთ.", "Script &amp; hook": "სცენარი და ჰუკი", "Motion design": "მოუშენ დიზაინი", "Voice-over": "გახმოვანება", "A/B variants": "A/B ვარიანტები", "Ad hooks": "სარეკლამო ჰუკები", "Brand videos": "ბრენდის ვიდეოები", "How it works": "როგორ ვმუშაობთ", "4 steps": "4 ნაბიჯი", "Brief": "ბრიფი", "Your product, audience and the one action you want people to take.": "თქვენი პროდუქტი, აუდიტორია და ერთი მოქმედება, რომელიც ხალხმა უნდა გააკეთოს.", "Hook &amp; script": "ჰუკი და სცენარი", "A scroll-stopping opening and a clear, short message.": "სქროლის გამაჩერებელი დასაწყისი და მოკლე, მკაფიო გზავნილი.", "Animation &amp; voice": "ანიმაცია და ხმა", "Motion design, voice-over and music, cut for each placement.": "ანიმაცია, გახმოვანება და მუსიკა, თითოეული განთავსებისთვის მორგებული.", "Test &amp; scale": "ტესტი და გაზრდა", "Several variants go live, and the winners get the budget.": "რამდენიმე ვარიანტი ეშვება და ბიუჯეტს საუკეთესოები იღებენ.", "Need videos that sell?": "გჭირდებათ ვიდეო, რომელიც ყიდის?", "Email me": "მომწერე", "See websites →": "საიტები →", "🔇 Tap for sound": "🔇 ხმისთვის დააჭირე", "Dolphins never fully sleep": "დელფინს არასდროს სძინავს", "Online store": "ონლაინ მაღაზია", "100,000 heartbeats a day": "გული დღეში 100 000-ჯერ ცემს", "Clinic · Google Ads": "კლინიკა · Google Ads", "What if the Moon disappeared?": "რა მოხდება, თუ მთვარე გაქრება?", "Google Maps": "Google Maps", "The shortest war in history": "ისტორიაში ყველაზე ხანმოკლე ომი", "Website": "საიტი", "“Half my ad budget is wasted”": "„ფულის ნახევარი იკარგება…“", "Tracking · Ads": "ტრეკინგი · რეკლამა", "The Great Pyramid": "დიდი პირამიდა", "Brand hook": "ბრენდის ჰუკი"});</script><script async src="https://www.instagram.com/embed.js"></script><script>
+<script>I18N.init({"__title": "ვიდეო რეკლამა — გიორგი კვარაცხელია", "Websites": "საიტები", "Videos": "ვიდეო", "For you": "შენთვის", "Video ads we make": "ვიდეო რეკლამა, რომელსაც ვქმნით", "Animated video ads that stop the scroll.": "ანიმაციური ვიდეო რეკლამა, რომელიც სქროლს აჩერებს.", "Short motion videos for Reels, TikTok and Stories: a hook in the first second, a clear message and a call to action. Script, design, animation and voice-over are all done in-house.": "მოკლე ანიმაციური ვიდეოები Reels-ის, TikTok-ისა და Stories-ისთვის: ჰუკი პირველსავე წამში, მკაფიო გზავნილი და მოწოდება მოქმედებისკენ. სცენარს, დიზაინს, ანიმაციასა და გახმოვანებას თავად ვაკეთებთ.", "Script &amp; hook": "სცენარი და ჰუკი", "Motion design": "მოუშენ დიზაინი", "Voice-over": "გახმოვანება", "A/B variants": "A/B ვარიანტები", "Ad hooks": "სარეკლამო ჰუკები", "Brand videos": "ბრენდის ვიდეოები", "How it works": "როგორ ვმუშაობთ", "4 steps": "4 ნაბიჯი", "Brief": "ბრიფი", "Your product, audience and the one action you want people to take.": "თქვენი პროდუქტი, აუდიტორია და ერთი მოქმედება, რომელიც ხალხმა უნდა გააკეთოს.", "Hook &amp; script": "ჰუკი და სცენარი", "A scroll-stopping opening and a clear, short message.": "სქროლის გამაჩერებელი დასაწყისი და მოკლე, მკაფიო გზავნილი.", "Animation &amp; voice": "ანიმაცია და ხმა", "Motion design, voice-over and music, cut for each placement.": "ანიმაცია, გახმოვანება და მუსიკა, თითოეული განთავსებისთვის მორგებული.", "Test &amp; scale": "ტესტი და გაზრდა", "Several variants go live, and the winners get the budget.": "რამდენიმე ვარიანტი ეშვება და ბიუჯეტს საუკეთესოები იღებენ.", "Need videos that sell?": "გჭირდებათ ვიდეო, რომელიც ყიდის?", "Email me": "მომწერე", "See websites →": "საიტები →", "🔇 Tap for sound": "🔇 ხმისთვის დააჭირე", "Dolphins never fully sleep": "დელფინს არასდროს სძინავს", "Online store": "ონლაინ მაღაზია", "100,000 heartbeats a day": "გული დღეში 100 000-ჯერ ცემს", "Clinic · Google Ads": "კლინიკა · Google Ads", "What if the Moon disappeared?": "რა მოხდება, თუ მთვარე გაქრება?", "Google Maps": "Google Maps", "The shortest war in history": "ისტორიაში ყველაზე ხანმოკლე ომი", "Website": "საიტი", "“Half my ad budget is wasted”": "„ფულის ნახევარი იკარგება…“", "Tracking · Ads": "ტრეკინგი · რეკლამა", "The Great Pyramid": "დიდი პირამიდა", "Quartz vs mechanical": "კვარცი თუ მექანიკა", "Casio F-91W — unchanged since 1989": "Casio F-91W — 1989 წლიდან თითქმის უცვლელი", "Why watches have jewels": "რატომ არის საათში ქვები?", "The watch that runs on light": "საათი, რომელიც სინათლით იკვებება"});</script><script>
 (function(){
 var vs=[].slice.call(document.querySelectorAll('.vbox video'));
 function lbl(v){var s=v.parentNode.querySelector('.snd');if(s)s.textContent=v.muted?(document.documentElement.lang==='ka'?'🔇 ხმისთვის დააჭირე':'🔇 Tap for sound'):'🔊';}
