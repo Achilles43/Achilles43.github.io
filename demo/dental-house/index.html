@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dental House — სტომატოლოგიური კლინიკა თბილისში (დემო)</title>
+<meta name="description" content="Dental House — სტომატოლოგიური კლინიკა ტაშკენტის 31-ში, 2006 წლიდან. ონლაინ ჩაწერა.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;500;600;700&family=Noto+Serif+Georgian:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0E2A2B;--ink2:#41595A;--mute:#6E8384;--line:#E3EAE8;
+  --bg:#FBFAF7;--card:#FFFFFF;--cream:#F3EFE7;
+  --pri:#0F6B63;--pri2:#13897E;--priSoft:#E3F2EF;--acc:#E9B872;
+  --r:22px;--sh:0 1px 2px rgba(14,42,43,.05),0 12px 40px -12px rgba(14,42,43,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Noto Sans Georgian',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.serif{font-family:'Noto Serif Georgian',serif}
+h1,h2,h3{line-height:1.2;letter-spacing:-.01em}
+h2{font-family:'Noto Serif Georgian',serif;font-size:clamp(28px,3.4vw,42px);font-weight:600}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--pri);text-transform:uppercase;letter-spacing:.08em}
+.eyebrow:before{content:"";width:18px;height:2px;background:var(--pri);border-radius:2px}
+.lead{color:var(--ink2);font-size:17px;max-width:620px}
+.sec{padding:96px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:44px;flex-wrap:wrap}
+.sec-head h2{margin-top:10px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:15px;transition:.25s}
+.btn-pri{background:var(--pri);color:#fff;box-shadow:0 10px 24px -10px rgba(15,107,99,.7)}
+.btn-pri:hover{background:var(--pri2);transform:translateY(-1px)}
+.btn-ghost{background:#fff;border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--pri);color:var(--pri)}
+.btn svg{width:18px;height:18px}
+
+/* demo bar */
+.demo{background:var(--ink);color:#CFE3DF;font-size:13px;text-align:center;padding:8px 16px}
+.demo b{color:#fff;font-weight:600}
+.demo a{color:var(--acc);text-decoration:underline;text-underline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(251,250,247,.85);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:.3s}
+header.scrolled{border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px}
+.logo-mark{width:38px;height:38px;border-radius:12px;background:var(--pri);display:grid;place-items:center}
+.logo-mark svg{width:22px;height:22px}
+.logo small{display:block;font-size:11px;font-weight:500;color:var(--mute);letter-spacing:.04em;margin-top:-3px}
+.menu{display:flex;gap:30px;font-size:15px;color:var(--ink2)}
+.menu a:hover{color:var(--pri)}
+.nav-r{display:flex;align-items:center;gap:18px}
+.tel{font-weight:600;font-size:15px;display:flex;align-items:center;gap:8px}
+.tel svg{width:18px;height:18px;color:var(--pri)}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);place-items:center}
+
+/* hero */
+.hero{padding:56px 0 40px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 6px;font-size:14px;color:var(--ink2)}
+.pill .g{display:inline-flex;align-items:center;gap:6px;background:var(--priSoft);color:var(--pri);border-radius:999px;padding:4px 10px;font-weight:600}
+.stars{color:#F2A93B;letter-spacing:1px}
+.hero h1{font-family:'Noto Serif Georgian',serif;font-size:clamp(36px,5vw,60px);font-weight:600;margin:22px 0 18px}
+.hero h1 em{font-style:normal;color:var(--pri);position:relative;white-space:nowrap}
+.hero h1 em:after{content:"";position:absolute;left:0;right:0;bottom:4px;height:10px;background:var(--acc);opacity:.35;border-radius:6px;z-index:-1}
+.hero .lead{font-size:18px}
+.cta{display:flex;gap:12px;margin:32px 0 36px;flex-wrap:wrap}
+.facts{display:flex;gap:34px;flex-wrap:wrap}
+.fact b{display:block;font-family:'Noto Serif Georgian',serif;font-size:30px;font-weight:600;color:var(--ink)}
+.fact span{font-size:14px;color:var(--mute)}
+.hero-vis{position:relative}
+.hero-img{border-radius:32px;overflow:hidden;aspect-ratio:4/4.3;box-shadow:var(--sh)}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.float{position:absolute;background:#fff;border-radius:18px;box-shadow:var(--sh);padding:14px 18px;display:flex;align-items:center;gap:12px;font-size:14px}
+.float .ic{width:42px;height:42px;border-radius:12px;background:var(--priSoft);color:var(--pri);display:grid;place-items:center}
+.float .ic svg{width:22px;height:22px}
+.float b{display:block;font-size:15px}
+.float span{color:var(--mute);font-size:13px}
+.f1{left:-28px;bottom:48px}
+.f2{right:-18px;top:36px}
+.blob{position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,var(--priSoft),transparent 65%);right:-140px;top:-120px;z-index:-1}
+
+/* quick book */
+.quick{margin-top:48px;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--sh);padding:14px;display:grid;grid-template-columns:1.2fr 1fr 1fr auto;gap:10px}
+.qf{border-radius:16px;background:var(--bg);padding:10px 16px;display:flex;flex-direction:column;justify-content:center}
+.qf label{font-size:12px;color:var(--mute);font-weight:500}
+.qf select,.qf input{border:0;background:transparent;font:inherit;font-size:15px;font-weight:600;color:var(--ink);outline:none;width:100%;appearance:none}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;transition:.3s;position:relative;overflow:hidden}
+.svc:hover{transform:translateY(-4px);box-shadow:var(--sh);border-color:transparent}
+.svc .ic{width:52px;height:52px;border-radius:16px;background:var(--priSoft);color:var(--pri);display:grid;place-items:center;margin-bottom:18px;transition:.3s}
+.svc:hover .ic{background:var(--pri);color:#fff}
+.svc .ic svg{width:26px;height:26px}
+.svc h3{font-size:18px;font-weight:600;margin-bottom:8px}
+.svc p{font-size:14.5px;color:var(--ink2)}
+.svc .more{margin-top:16px;font-size:14px;font-weight:600;color:var(--pri);display:inline-flex;gap:6px;align-items:center}
+
+/* feature */
+.feature{background:var(--ink);color:#fff;border-radius:36px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.feature .txt{padding:64px 56px}
+.feature h2{color:#fff}
+.feature .eyebrow{color:var(--acc)}.feature .eyebrow:before{background:var(--acc)}
+.feature .lead{color:#B9CFCB;margin:18px 0 30px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.why div{border-top:1px solid rgba(255,255,255,.14);padding-top:18px}
+.why b{display:block;font-size:16px;margin-bottom:4px}
+.why span{font-size:14px;color:#9FB8B4}
+.feature .pic{position:relative;min-height:420px}
+.feature .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;position:relative}
+.step:before{counter-increment:s;content:"0" counter(s);font-family:'Noto Serif Georgian',serif;font-size:40px;font-weight:600;color:var(--priSoft);-webkit-text-stroke:1px var(--pri);display:block;margin-bottom:10px}
+.step h3{font-size:17px;margin-bottom:6px}
+.step p{font-size:14.5px;color:var(--ink2)}
+
+/* prices */
+.prices{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.price-img{border-radius:28px;overflow:hidden;position:relative;aspect-ratio:4/4.6}
+.price-img img{width:100%;height:100%;object-fit:cover}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:14px;font-weight:500;transition:.2s}
+.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.plist{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.prow{display:flex;justify-content:space-between;gap:16px;padding:18px 24px;border-bottom:1px solid var(--line);font-size:15.5px}
+.prow:last-child{border:0}
+.prow b{white-space:nowrap;font-weight:600;color:var(--pri)}
+.note{font-size:13px;color:var(--mute);margin-top:12px;display:flex;gap:8px;align-items:center}
+.demo-chip{display:inline-block;font-size:11px;font-weight:600;color:#8A5A12;background:#FBEBD0;border-radius:6px;padding:2px 8px;letter-spacing:.02em}
+
+/* reviews */
+.rev{display:grid;grid-template-columns:360px 1fr;gap:28px;align-items:stretch}
+.score{background:var(--priSoft);border-radius:var(--r);padding:34px;display:flex;flex-direction:column;justify-content:space-between}
+.score .big{font-family:'Noto Serif Georgian',serif;font-size:72px;font-weight:600;line-height:1;color:var(--pri)}
+.score .stars{font-size:22px;margin:8px 0}
+.score p{color:var(--ink2);font-size:15px}
+.gl{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;margin-top:22px}
+.rev-slots{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.slot{border:1.5px dashed #CBD8D5;border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:12px;background:repeating-linear-gradient(135deg,#fff,#fff 12px,#FAFCFB 12px,#FAFCFB 24px)}
+.slot .ln{height:10px;border-radius:6px;background:#E8EFED}
+.slot .who{display:flex;gap:10px;align-items:center;margin-top:auto}
+.slot .av{width:38px;height:38px;border-radius:50%;background:#E8EFED}
+
+/* team */
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.doc{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.doc .ph{aspect-ratio:1/1.05;background:linear-gradient(160deg,var(--priSoft),var(--cream));display:grid;place-items:center;color:var(--pri)}
+.doc .ph svg{width:72px;height:72px;opacity:.5}
+.doc .in{padding:18px 20px}
+.doc b{display:block;font-size:16px}
+.doc span{font-size:14px;color:var(--mute)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.qa{border-bottom:1px solid var(--line)}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;font-size:17px;font-weight:600;text-align:left}
+.qa .pm{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;flex:none;transition:.3s}
+.qa.open .pm{background:var(--pri);border-color:var(--pri);color:#fff;transform:rotate(45deg)}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink2)}
+.qa .ans p{padding:0 0 22px;max-width:640px}
+
+/* booking */
+.book{background:linear-gradient(140deg,var(--pri),#0B4F49);border-radius:36px;color:#fff;padding:56px;display:grid;grid-template-columns:.9fr 1.1fr;gap:48px}
+.book h2{color:#fff}
+.book .lead{color:#CFE7E2;margin-top:14px}
+.book ul{list-style:none;margin-top:28px;display:grid;gap:12px}
+.book li{display:flex;gap:10px;align-items:center;color:#E6F3F0}
+.book li svg{width:20px;height:20px;color:var(--acc);flex:none}
+.bform{background:#fff;color:var(--ink);border-radius:26px;padding:28px}
+.prog{display:flex;gap:6px;margin-bottom:22px}
+.prog i{flex:1;height:4px;border-radius:4px;background:var(--line);transition:.3s}
+.prog i.on{background:var(--pri)}
+.stp{display:none}.stp.on{display:block;animation:fade .35s}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.stp h3{font-size:19px;margin-bottom:16px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{border:1px solid var(--line);border-radius:14px;padding:13px 14px;font-size:14.5px;font-weight:500;text-align:left;transition:.2s}
+.opt:hover{border-color:var(--pri)}
+.opt.sel{border-color:var(--pri);background:var(--priSoft);color:var(--pri)}
+.days{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:16px}
+.day{border:1px solid var(--line);border-radius:14px;padding:10px 4px;text-align:center;font-size:12px;color:var(--mute)}
+.day b{display:block;font-size:18px;color:var(--ink)}
+.day.sel{background:var(--ink);border-color:var(--ink);color:#B9CFCB}.day.sel b{color:#fff}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.time{border:1px solid var(--line);border-radius:12px;padding:10px;font-size:14px;font-weight:500}
+.time.sel{background:var(--pri);color:#fff;border-color:var(--pri)}
+.time:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.inp{width:100%;height:52px;border:1px solid var(--line);border-radius:14px;padding:0 16px;font:inherit;font-size:15px;margin-bottom:10px;outline:none;transition:.2s}
+.inp:focus{border-color:var(--pri);box-shadow:0 0 0 4px var(--priSoft)}
+.bnav{display:flex;justify-content:space-between;align-items:center;margin-top:22px}
+.back{font-size:14px;color:var(--mute);font-weight:500}
+.sum{background:var(--bg);border-radius:14px;padding:14px 16px;font-size:14px;color:var(--ink2);margin-bottom:12px}
+.sum b{color:var(--ink)}
+.done{text-align:center;padding:20px 0}
+.done .ok{width:72px;height:72px;border-radius:50%;background:var(--priSoft);color:var(--pri);display:grid;place-items:center;margin:0 auto 16px}
+.done .ok svg{width:34px;height:34px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1.3fr;gap:28px}
+.cinfo{display:grid;gap:14px}
+.ci{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 22px;display:flex;gap:16px;align-items:flex-start}
+.ci .ic{width:46px;height:46px;border-radius:14px;background:var(--priSoft);color:var(--pri);display:grid;place-items:center;flex:none}
+.ci .ic svg{width:22px;height:22px}
+.ci span{font-size:13px;color:var(--mute)}
+.ci b{display:block;font-size:16px;font-weight:600}
+.map{border-radius:24px;overflow:hidden;border:1px solid var(--line);min-height:380px}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;filter:saturate(.85)}
+
+footer{background:var(--ink);color:#9FB8B4;padding:56px 0 110px;margin-top:0;font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;font-size:15px;margin-bottom:14px}
+footer li{list-style:none;margin-bottom:8px}
+footer a:hover{color:#fff}
+.fb{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.fb a{color:var(--acc)}
+.soc{display:flex;gap:10px;margin-top:16px}
+.soc a{width:40px;height:40px;border-radius:12px;border:1px solid rgba(255,255,255,.15);display:grid;place-items:center}
+.soc svg{width:18px;height:18px}
+
+/* mobile bar */
+.mbar{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh);padding:8px;gap:8px}
+.mbar a{flex:1;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:15px}
+.mbar svg{width:18px;height:18px}
+
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:1020px){
+  .menu,.tel{display:none}.burger{display:grid}
+  .hero-grid,.feature,.prices,.rev,.faq,.book,.contact{grid-template-columns:1fr}
+  .svc-grid,.team{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .rev-slots{grid-template-columns:1fr 1fr}
+  .quick{grid-template-columns:1fr 1fr}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .f1{left:12px}.f2{right:12px}
+  .feature .txt{padding:44px 28px}
+  .book{padding:36px 22px}
+}
+@media(max-width:620px){
+  .wrap{padding:0 16px}
+  .sec{padding:68px 0}
+  .svc-grid,.team,.steps,.rev-slots,.quick,.fgrid{grid-template-columns:1fr}
+  .rev-slots .slot:nth-child(n+2){display:none}
+  .opts{grid-template-columns:1fr}
+  .days{grid-template-columns:repeat(3,1fr)}
+  .times{grid-template-columns:repeat(3,1fr)}
+  .mbar{display:flex}
+  .nav .btn{display:none}
+  .f2{display:none}
+  .facts{gap:22px}.fact b{font-size:24px}
+  .bform{padding:20px}
+  .hero{padding-top:32px}
+  .hero-img{aspect-ratio:4/3.6}
+  .facts .fact:last-child{display:none}
+}
+.drawer{position:fixed;inset:0;background:rgba(14,42,43,.4);z-index:80;display:none}
+.drawer.on{display:block}
+.drawer nav{position:absolute;right:0;top:0;bottom:0;width:min(320px,86vw);background:#fff;padding:28px;display:flex;flex-direction:column;gap:6px}
+.drawer nav a{padding:12px 0;font-size:18px;border-bottom:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<div class="demo"><b>დემო-კონცეფცია</b> · მომზადებულია Dental House-ისთვის · <a href="https://giorgikvaratskhelia.com/ka/" target="_blank">giorgikvaratskhelia.com</a></div>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#" class="logo">
+      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3c-2.2 0-4 1.8-4 4.3 0 2 .7 3.3 1.3 5 .7 2 .8 4 1.4 6.2.4 1.5 1 2.5 1.8 2.5 1.1 0 1.3-1.6 1.6-3.3.3-1.7.7-3.4 2.9-3.4s2.6 1.7 2.9 3.4c.3 1.7.5 3.3 1.6 3.3.8 0 1.4-1 1.8-2.5.6-2.2.7-4.2 1.4-6.2.6-1.7 1.3-3 1.3-5C21 4.8 19.2 3 17 3c-2 0-3 1.2-5 1.2S9 3 7 3z"/></svg></span>
+      <span>Dental House<small>2006 წლიდან</small></span>
+    </a>
+    <nav class="menu">
+      <a href="#services">სერვისები</a><a href="#about">კლინიკა</a><a href="#prices">ფასები</a><a href="#reviews">შეფასებები</a><a href="#faq">კითხვები</a><a href="#contact">კონტაქტი</a>
+    </nav>
+    <div class="nav-r">
+      <a class="tel" href="tel:+995568621159"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>568 62 11 59</a>
+      <a href="#book" class="btn btn-pri" style="height:46px">ჩაწერა</a>
+      <button class="burger" id="burger" aria-label="მენიუ"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="drawer" id="drawer"><nav>
+  <a href="#services">სერვისები</a><a href="#about">კლინიკა</a><a href="#prices">ფასები</a><a href="#reviews">შეფასებები</a><a href="#faq">კითხვები</a><a href="#contact">კონტაქტი</a>
+  <a href="#book" class="btn btn-pri" style="margin-top:18px;border:0">ონლაინ ჩაწერა</a>
+</nav></div>
+
+<section class="hero">
+  <div class="blob"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="pill"><span class="g"><span class="stars">★</span> 4.9</span> 413 შეფასება Google-ზე</span>
+        <h1>ჯანმრთელი ღიმილი <em>20 წლიანი</em> გამოცდილებით</h1>
+        <p class="lead">სტომატოლოგიური კლინიკა თბილისში, ტაშკენტის 31-ში. თერაპიიდან იმპლანტაციამდე, ერთ სივრცეში, მშვიდ და კომფორტულ გარემოში.</p>
+        <div class="cta">
+          <a href="#book" class="btn btn-pri">ონლაინ ჩაწერა <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="tel:+995568621159" class="btn btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>568 62 11 59</a>
+        </div>
+        <div class="facts">
+          <div class="fact"><b>2006</b><span>წლიდან ვმუშაობთ</span></div>
+          <div class="fact"><b>4.9 ★</b><span>Google-ის რეიტინგი</span></div>
+          <div class="fact"><b>36K+</b><span>გამომწერი Facebook-ზე</span></div>
+        </div>
+      </div>
+      <div class="hero-vis">
+        <div class="hero-img"><img src="hero.webp" alt="Dental House — ექიმი და პაციენტი"></div>
+        <div class="float f1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><b>ონლაინ ჩაწერა</b><span>2 წუთში, 24/7</span></div></div>
+        <div class="float f2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>ორშ–შაბ</b><span>10:00 – 19:00</span></div></div>
+      </div>
+    </div>
+
+    <form class="quick rv" onsubmit="event.preventDefault();quickGo()">
+      <div class="qf"><label>სერვისი</label><select id="qs"><option>კონსულტაცია</option><option>თერაპია</option><option>იმპლანტაცია</option><option>ორთოდონტია</option><option>გათეთრება</option><option>პროფესიული წმენდა</option><option>ბავშვთა სტომატოლოგია</option></select></div>
+      <div class="qf"><label>თარიღი</label><input id="qd" type="date"></div>
+      <div class="qf"><label>ტელეფონი</label><input id="qp" type="tel" placeholder="5XX XX XX XX"></div>
+      <button class="btn btn-pri" style="height:60px;border-radius:16px">დაჯავშნა</button>
+    </form>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">სერვისები</span><h2>ყველაფერი, რაც თქვენს ღიმილს სჭირდება</h2></div>
+      <p class="lead" style="max-width:420px">დიაგნოსტიკიდან რთულ მკურნალობამდე, გეგმითა და ფასით, რომელიც წინასწარ იცით.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M7 3c-2.2 0-4 1.8-4 4.3 0 2 .7 3.3 1.3 5 .7 2 .8 4 1.4 6.2.4 1.5 1 2.5 1.8 2.5 1.1 0 1.3-1.6 1.6-3.3.3-1.7.7-3.4 2.9-3.4s2.6 1.7 2.9 3.4c.3 1.7.5 3.3 1.6 3.3.8 0 1.4-1 1.8-2.5.6-2.2.7-4.2 1.4-6.2.6-1.7 1.3-3 1.3-5C21 4.8 19.2 3 17 3c-2 0-3 1.2-5 1.2S9 3 7 3z"/></svg></div><h3>თერაპია</h3><p>კარიესის მკურნალობა, ბჟენი და არხების ამოვსება თანამედროვე მასალებით.</p><a class="more" href="#book">ჩაწერა →</a></div>
+      <div class="svc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M8 3h8l-1 5H9z"/><path d="M10 8v3M14 8v3M9 11h6l-1 3h-4zM10.5 14l.5 7M13.5 14l-.5 7"/></svg></div><h3>იმპლანტაცია</h3><p>დაკარგული კბილის აღდგენა იმპლანტით, დაგეგმვიდან გვირგვინამდე.</p><a class="more" href="#book">ჩაწერა →</a></div>
+      <div class="svc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="9" width="5" height="6" rx="1.5"/><rect x="9.5" y="9" width="5" height="6" rx="1.5"/><rect x="16" y="9" width="5" height="6" rx="1.5"/><path d="M2 12h20"/></svg></div><h3>ორთოდონტია</h3><p>ბრეკეტები და ელაინერები სწორი თანკბილვისთვის, ნებისმიერ ასაკში.</p><a class="more" href="#book">ჩაწერა →</a></div>
+      <div class="svc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></div><h3>ესთეტიკა და გათეთრება</h3><p>ვინირები, გათეთრება და ღიმილის დიზაინი ბუნებრივი შედეგით.</p><a class="more" href="#book">ჩაწერა →</a></div>
+      <div class="svc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 10c2-4 14-4 16 0"/><path d="M6 10v3c0 4 2.7 7 6 7s6-3 6-7v-3"/></svg></div><h3>პაროდონტოლოგია</h3><p>ღრძილების მკურნალობა და პროფილაქტიკა, სისხლდენისა და ანთების პრევენცია.</p><a class="more" href="#book">ჩაწერა →</a></div>
+      <div class="svc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="9" r="5"/><path d="M10 8.5h.01M14 8.5h.01M10 11c1 .8 3 .8 4 0M7 21c.8-3 2.7-5 5-5s4.2 2 5 5"/></svg></div><h3>ბავშვთა სტომატოლოგია</h3><p>მშვიდი გარემო და მეგობრული მიდგომა, რომ ექიმთან ვიზიტი ბავშვს არ აშინებდეს.</p><a class="more" href="#book">ჩაწერა →</a></div>
+      <div class="svc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 20l6-6M14 4l6 6-8 8-6-6z"/><path d="M12 6l6 6"/></svg></div><h3>ქირურგია</h3><p>კბილის ამოღება, მათ შორის სიბრძნის კბილის, უმტკივნეულოდ და უსაფრთხოდ.</p><a class="more" href="#book">ჩაწერა →</a></div>
+      <div class="svc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M6 21l3-9M9 12l2-8h2l2 8M15 12l3 9"/><path d="M8 16h8"/></svg></div><h3>პროფესიული წმენდა</h3><p>ნადებისა და ქვის მოცილება, პოლირება და ინდივიდუალური რჩევები.</p><a class="more" href="#book">ჩაწერა →</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="about" style="padding-top:0">
+  <div class="wrap">
+    <div class="feature rv">
+      <div class="txt">
+        <span class="eyebrow">რატომ Dental House</span>
+        <h2>20 წელი პაციენტების ნდობით</h2>
+        <p class="lead">2006 წლიდან ვმკურნალობთ ოჯახებს თბილისში. ბევრი ჩვენი პაციენტი უკვე შვილებთან ერთად მოდის.</p>
+        <div class="why">
+          <div><b>წინასწარი გეგმა და ფასი</b><span>მკურნალობამდე ზუსტად იცით, რა გაკეთდება და რა ეღირება.</span></div>
+          <div><b>გამოცდილი ექიმები</b><span>თერაპევტები, ქირურგები, ორთოდონტები და პაროდონტოლოგები.</span></div>
+          <div><b>უმტკივნეულო მკურნალობა</b><span>თანამედროვე ანესთეზია და ფრთხილი მიდგომა.</span></div>
+          <div><b>მოსახერხებელი გრაფიკი</b><span>ორშაბათიდან შაბათამდე, 10:00-დან 19:00-მდე.</span></div>
+        </div>
+      </div>
+      <div class="pic"><img src="room.webp" alt="Dental House — კაბინეტი" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv"><div><span class="eyebrow">როგორ ვმუშაობთ</span><h2>პირველი ვიზიტიდან ჯანმრთელ ღიმილამდე</h2></div></div>
+    <div class="steps">
+      <div class="step rv"><h3>ჩაწერა</h3><p>ონლაინ, 2 წუთში, ან ტელეფონით. ვიზიტის დროს თქვენ ირჩევთ.</p></div>
+      <div class="step rv"><h3>კონსულტაცია</h3><p>ექიმი ათვალიერებს, საჭიროებისას აკეთებს რენტგენს და გიხსნით მდგომარეობას.</p></div>
+      <div class="step rv"><h3>გეგმა და ფასი</h3><p>იღებთ მკურნალობის გეგმას ეტაპებითა და ზუსტი ფასით, დამალული ხარჯების გარეშე.</p></div>
+      <div class="step rv"><h3>მკურნალობა და კონტროლი</h3><p>ვმკურნალობთ და შემდეგ ვიზიტზე თავად შეგახსენებთ.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="prices" style="padding-top:0">
+  <div class="wrap prices">
+    <div class="price-img rv"><img src="implant.webp" alt="იმპლანტის მოდელი" loading="lazy"></div>
+    <div class="rv">
+      <span class="eyebrow">ფასები</span>
+      <h2 style="margin:10px 0 24px">გამჭვირვალე ფასები</h2>
+      <div class="tabs" id="tabs">
+        <button class="tab on" data-t="0">თერაპია</button><button class="tab" data-t="1">იმპლანტაცია</button><button class="tab" data-t="2">ორთოდონტია</button><button class="tab" data-t="3">ესთეტიკა</button>
+      </div>
+      <div class="plist" id="plist"></div>
+      <p class="note"><span class="demo-chip">დემო</span> ფასები სანიმუშოა და კლინიკის რეალური ფასებით ჩანაცვლდება.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv"><div><span class="eyebrow">შეფასებები</span><h2>რას ამბობენ პაციენტები</h2></div></div>
+    <div class="rev">
+      <div class="score rv">
+        <div><div class="big">4.9</div><div class="stars">★★★★★</div><p>413 შეფასება Google-ზე</p></div>
+        <a class="gl" href="https://www.google.com/search?q=Dental+House+%E1%83%A2%E1%83%90%E1%83%A8%E1%83%99%E1%83%94%E1%83%9C%E1%83%A2%E1%83%98%E1%83%A1+31" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2c-2 1.5-4.5 2.4-7.2 2.4-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>ყველა შეფასება Google-ზე →</a>
+      </div>
+      <div>
+        <div class="rev-slots">
+          <div class="slot rv"><span class="stars">★★★★★</span><div class="ln"></div><div class="ln" style="width:85%"></div><div class="ln" style="width:60%"></div><div class="who"><div class="av"></div><div class="ln" style="width:90px"></div></div></div>
+          <div class="slot rv"><span class="stars">★★★★★</span><div class="ln"></div><div class="ln" style="width:75%"></div><div class="ln" style="width:80%"></div><div class="who"><div class="av"></div><div class="ln" style="width:90px"></div></div></div>
+          <div class="slot rv"><span class="stars">★★★★★</span><div class="ln"></div><div class="ln" style="width:90%"></div><div class="ln" style="width:50%"></div><div class="who"><div class="av"></div><div class="ln" style="width:90px"></div></div></div>
+        </div>
+        <p class="note"><span class="demo-chip">დემო</span> აქ ავტომატურად გამოჩნდება თქვენი ბოლო შეფასებები Google-იდან.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv"><div><span class="eyebrow">გუნდი</span><h2>ჩვენი ექიმები</h2></div><p class="lead" style="max-width:420px">თითოეულ ექიმს ექნება საკუთარი პროფილი: გამოცდილება, მიმართულება და პირდაპირ მასთან ჩაწერის ღილაკი.</p></div>
+    <div class="team">
+      <div class="doc rv"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg></div><div class="in"><b>თერაპევტ-პაროდონტოლოგი</b><span>კლინიკის ხელმძღვანელი</span></div></div>
+      <div class="doc rv"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg></div><div class="in"><b>ქირურგ-იმპლანტოლოგი</b><span>ექიმის სახელი</span></div></div>
+      <div class="doc rv"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg></div><div class="in"><b>ორთოდონტი</b><span>ექიმის სახელი</span></div></div>
+      <div class="doc rv"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg></div><div class="in"><b>ბავშვთა სტომატოლოგი</b><span>ექიმის სახელი</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap faq">
+    <div class="rv"><span class="eyebrow">კითხვები</span><h2 style="margin-top:10px">ხშირად დასმული კითხვები</h2><p class="lead" style="margin-top:14px">ვერ იპოვეთ პასუხი? დაგვირეკეთ: <a href="tel:+995568621159" style="color:var(--pri);font-weight:600">568 62 11 59</a></p></div>
+    <div class="rv" id="faqlist">
+      <div class="qa"><button>რა ღირს პირველი კონსულტაცია?<span class="pm">+</span></button><div class="ans"><p>კონსულტაციაზე ექიმი გათვალიერებთ და მკურნალობის გეგმას შეგიდგენთ. ზუსტ ფასს ჩაწერისას გეტყვით.</p></div></div>
+      <div class="qa"><button>მტკივნეულია მკურნალობა?<span class="pm">+</span></button><div class="ans"><p>ვიყენებთ თანამედროვე ადგილობრივ ანესთეზიას, ამიტომ პროცედურების უმეტესობა უმტკივნეულოა.</p></div></div>
+      <div class="qa"><button>შესაძლებელია განვადებით გადახდა?<span class="pm">+</span></button><div class="ans"><p>დიდი მოცულობის მკურნალობაზე, მაგალითად იმპლანტაციაზე, გადახდის მოქნილ პირობებს შემოგთავაზებთ.</p></div></div>
+      <div class="qa"><button>ბავშვებსაც მკურნალობთ?<span class="pm">+</span></button><div class="ans"><p>დიახ, ბავშვებთან მუშაობს ექიმი, რომელიც ვიზიტს მშვიდ და მეგობრულ გარემოში ატარებს.</p></div></div>
+      <div class="qa"><button>რამდენი ხანი გრძელდება იმპლანტაცია?<span class="pm">+</span></button><div class="ans"><p>ჩვეულებრივ რამდენიმე თვე: იმპლანტის ჩადგმა, შეხორცება და გვირგვინის დამაგრება. ზუსტ ვადებს კონსულტაციაზე გეტყვით.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="book" style="padding-top:0">
+  <div class="wrap">
+    <div class="book rv">
+      <div>
+        <span class="eyebrow" style="color:var(--acc)">ონლაინ ჩაწერა</span>
+        <h2 style="margin-top:10px">ჩაეწერეთ ვიზიტზე 2 წუთში</h2>
+        <p class="lead">აირჩიეთ სერვისი, დღე და დრო. ჯავშანს კლინიკა მაშინვე მიიღებს და დასადასტურებლად დაგიკავშირდებათ.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg>ზარის გარეშე, დღე-ღამის ნებისმიერ დროს</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg>SMS შეხსენება ვიზიტამდე</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg>ხელმისაწვდომი დროები რეალურ დროში</li>
+        </ul>
+      </div>
+      <div class="bform">
+        <div class="prog"><i class="on"></i><i></i><i></i><i></i></div>
+        <div class="stp on" data-s="1"><h3>რა გაწუხებთ?</h3><div class="opts" id="svcOpts"></div></div>
+        <div class="stp" data-s="2"><h3>აირჩიეთ დღე და დრო</h3><div class="days" id="days"></div><div class="times" id="times"></div></div>
+        <div class="stp" data-s="3"><h3>თქვენი მონაცემები</h3><div class="sum" id="sum"></div><input class="inp" id="nm" placeholder="სახელი და გვარი"><input class="inp" id="ph" type="tel" placeholder="ტელეფონი"><textarea class="inp" id="cm" placeholder="კომენტარი (არასავალდებულო)" style="height:80px;padding-top:14px;resize:none"></textarea></div>
+        <div class="stp" data-s="4"><div class="done"><div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l4 4 10-10"/></svg></div><h3>ჯავშანი მიღებულია!</h3><p style="color:var(--ink2);font-size:15px" id="doneTxt"></p><p class="note" style="justify-content:center;margin-top:16px"><span class="demo-chip">დემო</span> რეალურ საიტზე კლინიკა ჯავშანს მაშინვე მიიღებს SMS-ით ან მეილით.</p></div></div>
+        <div class="bnav" id="bnav"><button class="back" id="bk" style="visibility:hidden">← უკან</button><button class="btn btn-pri" id="nx" disabled style="opacity:.5">გაგრძელება</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv"><div><span class="eyebrow">კონტაქტი</span><h2>გელოდებით კლინიკაში</h2></div></div>
+    <div class="contact">
+      <div class="cinfo">
+        <div class="ci rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><span>მისამართი</span><b>ტაშკენტის ქ. 31, თბილისი</b></div></div>
+        <div class="ci rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><div><span>ტელეფონი</span><b><a href="tel:+995568621159">568 62 11 59</a></b><b style="font-weight:500;font-size:15px"><a href="tel:+995322380067">032 238 00 67</a></b></div></div>
+        <div class="ci rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><span>სამუშაო საათები</span><b>ორშ – შაბ: 10:00 – 19:00</b><span>კვირა: დასვენება</span></div></div>
+      </div>
+      <div class="map rv"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Dental+House,+Tashkent+St+31,+Tbilisi&output=embed" title="რუკა"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><div class="logo" style="color:#fff"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M7 3c-2.2 0-4 1.8-4 4.3 0 2 .7 3.3 1.3 5 .7 2 .8 4 1.4 6.2.4 1.5 1 2.5 1.8 2.5 1.1 0 1.3-1.6 1.6-3.3.3-1.7.7-3.4 2.9-3.4s2.6 1.7 2.9 3.4c.3 1.7.5 3.3 1.6 3.3.8 0 1.4-1 1.8-2.5.6-2.2.7-4.2 1.4-6.2.6-1.7 1.3-3 1.3-5C21 4.8 19.2 3 17 3c-2 0-3 1.2-5 1.2S9 3 7 3z"/></svg></span>Dental House</div><p style="margin-top:14px;max-width:280px">სტომატოლოგიური კლინიკა თბილისში, 2006 წლიდან.</p>
+        <div class="soc"><a href="https://www.facebook.com/dentalhouse.georgia" target="_blank" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a><a href="https://www.instagram.com/dentalhouse_2006/" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></div></div>
+      <div><h4>სერვისები</h4><ul><li><a href="#services">თერაპია</a></li><li><a href="#services">იმპლანტაცია</a></li><li><a href="#services">ორთოდონტია</a></li><li><a href="#services">ესთეტიკა</a></li></ul></div>
+      <div><h4>კლინიკა</h4><ul><li><a href="#about">ჩვენ შესახებ</a></li><li><a href="#prices">ფასები</a></li><li><a href="#reviews">შეფასებები</a></li><li><a href="#faq">კითხვები</a></li></ul></div>
+      <div><h4>კონტაქტი</h4><ul><li>ტაშკენტის ქ. 31</li><li><a href="tel:+995568621159">568 62 11 59</a></li><li>ორშ–შაბ 10:00–19:00</li></ul></div>
+    </div>
+    <div class="fb"><span>© Dental House</span><span>დემო-კონცეფცია · დიზაინი და განვითარება: <a href="https://giorgikvaratskhelia.com/ka/" target="_blank">giorgikvaratskhelia.com</a></span></div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a href="tel:+995568621159" style="background:var(--priSoft);color:var(--pri)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>დარეკვა</a>
+  <a href="#book" style="background:var(--pri);color:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>ჩაწერა</a>
+</div>
+
+<script>
+// header + drawer
+const hdr=document.getElementById('hdr');addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10));
+const dr=document.getElementById('drawer');document.getElementById('burger').onclick=()=>dr.classList.add('on');dr.onclick=e=>{if(e.target===dr||e.target.tagName==='A')dr.classList.remove('on')};
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+// prices
+const P=[[['კონსულტაცია და გასინჯვა','20 ₾-დან'],['კარიესის მკურნალობა (ბჟენი)','80 ₾-დან'],['არხის მკურნალობა','150 ₾-დან'],['პროფესიული წმენდა','70 ₾-დან']],
+[['იმპლანტი (ჩადგმა)','1 200 ₾-დან'],['მეტალოკერამიკული გვირგვინი','350 ₾-დან'],['ცირკონის გვირგვინი','600 ₾-დან'],['ძვლის აღდგენა','400 ₾-დან']],
+[['ორთოდონტის კონსულტაცია','30 ₾-დან'],['მეტალის ბრეკეტები','1 500 ₾-დან'],['კერამიკული ბრეკეტები','2 200 ₾-დან'],['ელაინერები','3 500 ₾-დან']],
+[['კბილების გათეთრება','350 ₾-დან'],['კერამიკული ვინირი (1 კბილი)','700 ₾-დან'],['კომპოზიტური რესტავრაცია','150 ₾-დან'],['ღიმილის დიზაინი','კონსულტაციით']]];
+const pl=document.getElementById('plist');function showP(i){pl.innerHTML=P[i].map(r=>`<div class="prow"><span>${r[0]}</span><b>${r[1]}</b></div>`).join('')}showP(0);
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));t.classList.add('on');showP(+t.dataset.t)});
+// faq
+document.querySelectorAll('.qa button').forEach(b=>b.onclick=()=>{const q=b.parentElement,a=q.querySelector('.ans'),o=q.classList.toggle('open');a.style.maxHeight=o?a.scrollHeight+'px':0});
+// booking
+const SV=['კონსულტაცია','კბილი მტკივა','იმპლანტაცია','ბრეკეტები / ელაინერი','გათეთრება / ესთეტიკა','პროფესიული წმენდა','ბავშვის ვიზიტი','სხვა'];
+const B={s:null,d:null,t:null};let step=1;
+const so=document.getElementById('svcOpts');so.innerHTML=SV.map(s=>`<button class="opt">${s}</button>`).join('');
+so.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{so.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));o.classList.add('sel');B.s=o.textContent;upd()});
+const WD=['კვ','ორშ','სამ','ოთხ','ხუთ','პარ','შაბ'],MO=['იან','თებ','მარ','აპრ','მაი','ივნ','ივლ','აგვ','სექ','ოქტ','ნოე','დეკ'];
+const dd=document.getElementById('days');let ds=[],x=new Date();while(ds.length<6){x.setDate(x.getDate()+1);if(x.getDay()!==0)ds.push(new Date(x))}
+dd.innerHTML=ds.map((d,i)=>`<button class="day" data-i="${i}">${WD[d.getDay()]}<b>${d.getDate()}</b>${MO[d.getMonth()]}</button>`).join('');
+const tt=document.getElementById('times');
+dd.querySelectorAll('.day').forEach(b=>b.onclick=()=>{dd.querySelectorAll('.day').forEach(y=>y.classList.remove('sel'));b.classList.add('sel');B.d=ds[+b.dataset.i];B.t=null;
+  const sl=['10:00','11:00','12:00','13:00','14:30','15:30','16:30','17:30'];tt.innerHTML=sl.map((s,k)=>`<button class="time" ${((k*7+B.d.getDate())%5===0)?'disabled':''}>${s}</button>`).join('');
+  tt.querySelectorAll('.time:not([disabled])').forEach(t=>t.onclick=()=>{tt.querySelectorAll('.time').forEach(y=>y.classList.remove('sel'));t.classList.add('sel');B.t=t.textContent;upd()});upd()});
+const nx=document.getElementById('nx'),bk=document.getElementById('bk');
+['nm','ph'].forEach(id=>document.getElementById(id).oninput=upd);
+function ok(){if(step===1)return!!B.s;if(step===2)return B.d&&B.t;if(step===3)return document.getElementById('nm').value.trim().length>1&&document.getElementById('ph').value.replace(/\D/g,'').length>=9;return true}
+function upd(){const v=ok();nx.disabled=!v;nx.style.opacity=v?1:.5}
+function fmt(d){return WD[d.getDay()]+', '+d.getDate()+' '+MO[d.getMonth()]}
+function go(n){step=n;document.querySelectorAll('.stp').forEach(s=>s.classList.toggle('on',+s.dataset.s===n));document.querySelectorAll('.prog i').forEach((p,i)=>p.classList.toggle('on',i<n));
+  bk.style.visibility=(n>1&&n<4)?'visible':'hidden';nx.textContent=n===3?'დაჯავშნა':'გაგრძელება';document.getElementById('bnav').style.display=n===4?'none':'flex';
+  if(n===3)document.getElementById('sum').innerHTML=`<b>${B.s}</b> · ${fmt(B.d)}, ${B.t}`;
+  if(n===4)document.getElementById('doneTxt').innerHTML=`${fmt(B.d)}, ${B.t} · ${B.s}<br>დასადასტურებლად მალე დაგიკავშირდებით.`;upd()}
+nx.onclick=()=>{if(ok())go(step+1)};bk.onclick=()=>go(step-1);
+function quickGo(){const s=document.getElementById('qs').value;document.getElementById('book').scrollIntoView({behavior:'smooth'});const m=[...so.querySelectorAll('.opt')].find(o=>o.textContent.startsWith(s.slice(0,5)));if(m)m.click()}
+document.getElementById('qd').min=new Date().toISOString().slice(0,10);
+</script>
+</body>
+</html>
